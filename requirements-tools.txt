@@ -1,0 +1,4 @@
+# Sólo para generar los audios en local (NO se instala en el hosting).
+-r requirements.txt
+piper-tts==1.8.0
+numpy

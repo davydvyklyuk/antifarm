@@ -1,0 +1,8 @@
+# discord.py[voice] añade PyNaCl y davey (protocolo DAVE de cifrado E2EE de voz, obligatorio desde 03/2026).
+# No se necesita FFmpeg ni libopus: los audios ya están en Opus.
+discord.py[voice]==2.7.1
+# davey 0.2.0 cambió su API (execute_transition) y con discord.py 2.7.1 la sesión DAVE nunca
+# queda lista: el audio se envía sin cifrar y Discord lo descarta. 0.1.7 funciona (verificado).
+davey==0.1.7
+aiosqlite==0.21.0
+python-dotenv==1.2.2

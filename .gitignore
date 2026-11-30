@@ -1,0 +1,40 @@
+# Secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Datos en tiempo de ejecución
+data/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Paquete de despliegue generado
+antifarm-fadehost.zip
+
+# Datos de TU servidor (IDs, nombres de miembros): nunca en el repositorio público.
+# tools/build_zip.py los incluye en el ZIP de despliegue si existen en local.
+config_seed.json
+voice_names.json
+assets/voice/names/
+
+# Modelos TTS (60 MB, sólo para generar audios en local) y muestras
+tools/.voices/
+*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
